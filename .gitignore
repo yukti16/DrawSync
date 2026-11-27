@@ -1,0 +1,6 @@
+target/
+*.class
+.idea/
+nbproject/private/
+build/
+dist/
